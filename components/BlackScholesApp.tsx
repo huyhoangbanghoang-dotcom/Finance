@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import Link from "next/link";
 import {
   calculateBlackScholes,
   OptionType,
@@ -158,53 +157,6 @@ export default function BlackScholesApp({ lang }: { lang: Locale }) {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
-      {/* Top Bar */}
-      <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6">
-          <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 font-mono text-sm font-bold text-white">
-              ∫dW
-            </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <span className="font-bold tracking-tight text-slate-900">
-                  FinanceStochastic
-                </span>
-                <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[11px] font-semibold text-blue-700">
-                  Quant Lab
-                </span>
-              </div>
-              <p className="hidden text-xs text-slate-500 sm:block">
-                {t.brandSub}
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-100 p-1 text-xs font-semibold">
-            <Link
-              href="/en"
-              className={`rounded-md px-3 py-1.5 transition ${
-                lang === "en"
-                  ? "bg-white text-slate-900 shadow-xs"
-                  : "text-slate-600 hover:text-slate-900"
-              }`}
-            >
-              EN
-            </Link>
-            <Link
-              href="/vi"
-              className={`rounded-md px-3 py-1.5 transition ${
-                lang === "vi"
-                  ? "bg-white text-slate-900 shadow-xs"
-                  : "text-slate-600 hover:text-slate-900"
-              }`}
-            >
-              VI
-            </Link>
-          </div>
-        </div>
-      </header>
-
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
         {/* Hero */}
         <div className="mb-6 flex flex-col justify-between gap-4 border-b border-slate-200 pb-6 lg:flex-row lg:items-end">
